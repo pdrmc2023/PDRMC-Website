@@ -163,37 +163,35 @@ While the project is a single Flask application, we will design it as a set of m
 
 ## 4. Complete Folder Structure
 
-```text
 drug_rehab_center/
 │
 ├── frontend/
-│   ├── public/                     # Static files served directly
+│   ├── public/
 │   │   ├── favicon.ico
-│   │   └── robots.txt              # SEO control
+│   │   └── robots.txt
 │   ├── css/
-│   │   ├── main.css                # Global styles and Bootstrap overrides
-│   │   └── admin.css               # Styles specific to the admin dashboard
+│   │   ├── main.css
+│   │   └── admin.css
 │   ├── js/
-│   │   ├── main.js                 # Global JS (navbar toggle, theme, etc.)
-│   │   ├── api.js                  # Centralized API communication module (Axios/Fetch wrapper)
-│   │   ├── appointment.js          # Logic for the appointment form
-│   │   ├── contact.js              # Logic for the contact form
+│   │   ├── main.js
+│   │   ├── api.js
+│   │   ├── appointment.js
+│   │   ├── contact.js
 │   │   └── admin/
-│   │       ├── dashboard.js        # Logic for loading and displaying dashboard stats
-│   │       └── appointment-manager.js # Admin logic for viewing/updating appointments
-│   ├── pages/                      # HTML Pages
-│   │   ├── index.html              # Home Page
-│   │   ├── services.html           # Services Page
-│   │   ├── appointment.html        # Appointment Booking Form
-│   │   ├── contact.html            # Contact Us Page
-│   │   └── admin.html              # Admin Dashboard (Login/App)
-│   ├── assets/                     # Images, fonts, etc.
-│   │   ├── images/
-│   │   └── fonts/
-│   └── index.html                  # Main entry point (or can be public/index.html)
+│   │       ├── dashboard.js
+│   │       └── appointment-manager.js
+│   ├── pages/
+│   │   ├── index.html
+│   │   ├── services.html
+│   │   ├── appointment.html
+│   │   ├── contact.html
+│   │   └── admin.html
+│   └── assets/
+│       ├── images/
+│       └── fonts/
 │
 ├── backend/
-│   ├── services/                   # Each microservice is a package here
+│   ├── services/
 │   │   ├── auth_service/
 │   │   │   ├── __init__.py
 │   │   │   ├── routes.py
@@ -219,27 +217,25 @@ drug_rehab_center/
 │   │       ├── __init__.py
 │   │       ├── routes.py
 │   │       └── email_sender.py
-│   ├── app.py                      # Main Flask Application Entry Point (API Gateway)
-│   ├── config.py                   # Global Configuration (DB URI, Secret Keys, etc.)
-│   ├── extensions.py               # Initialize Flask extensions (SQLAlchemy, Mail, etc.)
-│   └── utils.py                    # Global helper functions
+│   ├── app.py
+│   ├── config.py
+│   ├── extensions.py
+│   └── utils.py
 │
 ├── database/
-│   ├── migrations/                 # Alembic migrations for version control
-│   ├── seed_data.py                # Script to populate DB with initial data (e.g., default admin, services)
-│   └── create_tables.py            # Script to create tables based on models
+│   ├── migrations/
+│   ├── seed_data.py
+│   └── create_tables.py
 │
 ├── deployment/
-│   ├── Dockerfile                  # (Optional) For containerization
-│   ├── docker-compose.yml          # (Optional) For local development
-│   ├── nginx.conf                  # (Optional) Configuration for reverse proxy
-│   └── requirements.txt            # Python package dependencies
+│   ├── Dockerfile
+│   ├── docker-compose.yml
+│   ├── nginx.conf
+│   └── requirements.txt
 │
-├── .env.example                    # Template for environment variables
+├── .env.example
 ├── .gitignore
-└── README.md                       # Project setup instructions
-```
-
+└── README.md
 ---
 
 ## 5. Frontend Architecture
