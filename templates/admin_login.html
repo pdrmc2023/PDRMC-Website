@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block title %}Admin Login{% endblock %}
+{% block content %}
+<section class="login-page"><div class="login-card"><div class="brand centered-brand"><span class="brand-mark">+</span><span><strong>Hope</strong> Admin</span></div><h1>Welcome back</h1><p class="muted">Sign in to manage appointments, services and messages.</p><form method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><label>Username<input required name="username" autocomplete="username"></label><label>Password<input required type="password" name="password" autocomplete="current-password"></label><button class="btn btn-primary full" type="submit">Sign in</button></form><small class="login-note">Use the admin credentials configured in your local .env file.</small></div></section>
+{% endblock %}

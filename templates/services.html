@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Our Services | Hope Recovery Center{% endblock %}
+{% block content %}
+<section class="page-hero"><div class="container"><span class="eyebrow">OUR SERVICES</span><h1>Care with a clear<br><em>path forward.</em></h1><p>Explore the support available through our rehabilitation and recovery programs.</p></div></section>
+<section class="section"><div class="container service-list">
+{% for service in services %}
+<article class="service-row"><div class="service-number">0{{ loop.index }}</div><div><h2>{{ service.title }}</h2><p class="lead">{{ service.short_description }}</p><p>{{ service.detailed_description }}</p></div><a class="circle-arrow" href="{{ url_for('appointment') }}">→</a></article>
+{% endfor %}
+</div></section>
+<section class="cta-band"><div class="container cta-inner"><h2>Not sure where to begin?</h2><a class="btn btn-light" href="{{ url_for('contact') }}">Contact us</a></div></section>
+{% endblock %}
